@@ -16,7 +16,7 @@ repositories {
 dependencies {
     /* Minecraft dependency here! */
 
-    implementation fg.deobf('curse.maven:advancednetherite-545354:{file_id}')
+    implementation fg.deobf('curse.maven:moreconcrete-545354:{file_id}')
 }
 ```
 
