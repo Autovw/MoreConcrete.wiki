@@ -1,0 +1,1 @@
+Join [Autovw's Modding Community Discord Server](https://discord.com/invite/KP3BBatuw5) to get notified about updates, mod support and more!
