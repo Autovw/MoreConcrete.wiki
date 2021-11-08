@@ -3,5 +3,5 @@ Getting started
 * [Installation](https://github.com/Autovw/MoreConcrete/wiki/Installation)
 
 Development / Technical information
-* [Developing](https://github.com/Autovw/AdvancedNetherite/wiki/Developing)
-  * [List of versions](https://github.com/Autovw/AdvancedNetherite/wiki/List-of-versions)
+* [Developing](https://github.com/Autovw/MoreConcrete/wiki/Developing)
+  * [List of versions](https://github.com/Autovw/MoreConcrete/wiki/List-of-versions)
