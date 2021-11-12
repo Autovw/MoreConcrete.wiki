@@ -2,6 +2,24 @@
 
 *Listed from the newest version to the oldest version*
 
+**More Concrete 1.0.1**
+
+Changelog:
+
+```markdown
+* 🐛 Fixed gson errors when loading the mod on a server
+```
+
+Available Minecraft version + file_id:
+
+```json
+"1.17.1": 3523749
+"1.16.3 / 1.16.4 / 1.16.5": 3523748
+"1.15.2": 3523747
+```
+
+***
+
 **More Concrete 1.0.0**
 
 Changelog:
