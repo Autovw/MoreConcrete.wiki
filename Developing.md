@@ -9,9 +9,9 @@ repositories {
 }
 
 // Replace {file_id} with the version you want to use!
-// 1.0.0-1.17.1: 3519484
-// 1.0.0-1.16.5: 3519483
-// 1.0.0-1.15.2: 3519482
+// 1.0.1-1.17.1: 3523749
+// 1.0.1-1.16.5: 3523748
+// 1.0.1-1.15.2: 3523747
 
 dependencies {
     /* Minecraft dependency here! */
