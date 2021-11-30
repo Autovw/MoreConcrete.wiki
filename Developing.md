@@ -9,8 +9,8 @@ repositories {
 }
 
 // Replace {file_id} with the version you want to use!
-// 1.0.1-1.17.1: 3523749
-// 1.0.1-1.16.5: 3523748
+// 1.1.0-1.17.1: 3541780
+// 1.1.0-1.16.5: 3541779
 // 1.0.1-1.15.2: 3523747
 
 dependencies {
@@ -31,7 +31,7 @@ When creating an add-on for _More Concrete_ you will also need to add some code 
 [[dependencies.<your_mod_id>]]
     modId="moreconcrete"
     mandatory=true #or false if this mod is not required on the user end.
-    versionRange="[1.0.0,)"
+    versionRange="[1.1.0,)"
     ordering="NONE"
     side="BOTH"
 ```
