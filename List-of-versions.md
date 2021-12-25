@@ -2,6 +2,24 @@
 
 *Listed from the newest version to the oldest version*
 
+**More Concrete 1.2.0**
+
+Changelog:
+
+```markdown
++ ✨ Added Concrete Fences
++ ✨ Added Concrete Fence Gates
+* 🐛 Concrete Levers recipes now require Sticks to unlock
+```
+
+Available Minecraft version + file_id:
+
+```json
+"1.18.1": 3579968
+```
+
+***
+
 **More Concrete 1.1.0**
 
 Changelog:
