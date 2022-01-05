@@ -20,6 +20,24 @@ Available Minecraft version + file_id:
 
 ***
 
+**More Concrete 1.1.1**
+
+Changelog:
+
+```markdown
++ 🇷🇺 Added ru_ru translation (Thanks Slavik.art)
+* 🐛 Fixed blocks not droppig when mined with correct tool
+```
+
+Available Minecraft version + file_id:
+
+```json
+"1.17.1": 3595056
+"1.16.5": 3595055
+```
+
+***
+
 **More Concrete 1.1.0**
 
 Changelog:
