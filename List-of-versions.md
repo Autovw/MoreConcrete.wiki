@@ -2,6 +2,23 @@
 
 *Listed from the newest version to the oldest version*
 
+**More Concrete 1.2.1**
+
+Changelog:
+
+```markdown
++ 🇷🇺 Added ru_ru translation (Thanks Slavik.art)
+* 🐛 Fixed blocks not dropping when mined with correct tool
+```
+
+Available Minecraft version + file_id:
+
+```json
+"1.18.1": 3595069
+```
+
+***
+
 **More Concrete 1.2.0**
 
 Changelog:
