@@ -9,6 +9,7 @@ repositories {
 }
 
 // Replace {file_id} with the version you want to use!
+// 1.2.2-1.18.2: 3670790
 // 1.2.1-1.18.1: 3595069
 // 1.1.1-1.17.1: 3595056
 // 1.1.1-1.16.5: 3595055
