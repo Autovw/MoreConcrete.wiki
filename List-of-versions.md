@@ -2,6 +2,24 @@
 
 *Listed from the newest version to the oldest version*
 
+**More Concrete 1.2.2**
+
+Changelog:
+
+```markdown
++ ⬆️ Updated to Forge 1.18.2
+
+This version requires at least Forge 1.18.2 - 40.0.2!!!
+```
+
+Available Minecraft version + file_id:
+
+```json
+"1.18.2": 3670790
+```
+
+***
+
 **More Concrete 1.2.1**
 
 Changelog:
