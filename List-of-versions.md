@@ -2,6 +2,26 @@
 
 *Listed from the newest version to the oldest version*
 
+**More Concrete 1.3.0**
+
+Changelog:
+
+```markdown
++ ✨ Backported Fences and Fence Gates to 1.16.5
++ ⚡ Added more mod tags to vanilla tags
+* 🔨 Complete overhaul of model generators
+* 🔨 Registry related changes
+```
+
+Available Minecraft version + file_id:
+
+```json
+"1.18.2": 3734176
+"1.16.5": 3734175
+```
+
+***
+
 **More Concrete 1.2.2**
 
 Changelog:
