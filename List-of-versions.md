@@ -2,6 +2,27 @@
 
 *Listed from the newest version to the oldest version*
 
+**More Concrete 1.4.0**
+
+Changelog:
+
+```markdown
++ ✨ Added Concrete Buttons
++ ⚡ Updated translation keys
++ ⚡ File size optimizations
++ ⬇️ Backported changes to 1.18.1
+```
+
+Available Minecraft version + file_id:
+
+```json
+"1.18.2": 3778480
+"1.18.1": 3778479
+"1.16.5": 3778478
+```
+
+***
+
 **More Concrete 1.3.0**
 
 Changelog:
