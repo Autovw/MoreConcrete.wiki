@@ -2,6 +2,23 @@
 
 *Listed from the newest version to the oldest version*
 
+**More Concrete 1.4.1**
+
+Changelog:
+
+```markdown
++ ⬆️ Updated to Minecraft 1.19
++ 🇩🇪 Added de_de translation (Thanks DancerVlt69)
+```
+
+Available Minecraft version + file_id:
+
+```json
+"1.19": 3822244
+```
+
+***
+
 **More Concrete 1.4.0**
 
 Changelog:
